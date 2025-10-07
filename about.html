@@ -1,0 +1,162 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/about.css">
+    <title>About Us</title>
+</head>
+<body>
+     <header>
+       <!-- <a href="index.html" id="logo"><img src="img/logohand-removebg-preview.png" alt="logo" ></a>  -->
+       <a href="index.html" id="logo"><img src="assets/img/logof.png" alt="logo" ></a> 
+       <img src="assets/img/menu.png" alt="menu" id="menu" onclick="showmenu()">
+        <div id="navlink">
+        <ul id="navul">
+            
+        <li><a href="">Products</a></li>
+        <li> <a href="index.html">Home</a></li>
+       <li>
+             <a href=""><img src="assets/img/cart-bold.png" alt="cart" width="26px"></a>
+        </li>
+        <li> <a href=""><img src="assets/img/user-filled.png" alt="login" width="26px"></a></li>
+        <li id="close"> <a href="#" onclick="hidemenu()">Close</a></li>
+        </ul>
+    </header>
+
+    <!-- ------------------------------------------ -->
+    <section id="title">
+        
+        <p id="about">About Us</p>
+        <h1>Connecting Sellers and Buyers — Simply & Securely</h1>
+        <p id="text">MarketHub is a trusted online marketplace where sellers can showcase their products and buyers can shop with confidence, all in one place.</p>
+        <button>Start Shopping</button>
+    </section>
+
+        <!-- ------------------------------------------ -->
+
+    <section id="whyus">
+<h2>How It Works ?</h2>
+<div id="cont">
+    <div  class="card">
+        <h3>For Sellers</h3>
+          <ol >
+            <li><strong>Create an Account</strong> and complete your store profile.</li>
+            <li><strong>List Your Products</strong> with high-quality images, descriptions, and pricing.</li>
+            <li><strong>Receive Orders</strong> and track them from your dashboard.</li>
+            <li><strong>Ship Items</strong> using your preferred shipping provider.</li>
+            <li><strong>Get Paid</strong> once the order is successfully delivered.</li>
+          </ol>
+    </div>
+    <div  class="card">
+        <h3>For Buyers</h3>
+          <ol >
+            <li><strong>Browse</strong> products, stores, and categories.</li>
+            <li><strong>Add to Cart</strong> and choose your preferred payment method.</li>
+            <li><strong>Pay Securely</strong> and track your shipment in real-time.</li>
+            <li><strong>Receive</strong> your order and leave a review.</li>
+            <li><strong>Experience</strong> seamless integration with your daily workflow.</li>
+
+            <li><strong>Enjoy</strong> exclusive offers and come back for more great deals.</li>
+          </ol>
+    </div>
+    
+
+</div>
+<h2>Trust & Safety</h2>
+<div class="card2">
+        <p>Your safety is our top priority. We use strong encryption to secure your payment data and partner with reliable payment gateways. All stores are reviewed to ensure they meet our policies, and any disputes are handled transparently.</p>
+        <ul >
+          <li>Data protection and privacy for all users.</li>
+          <li>Clear dispute resolution process.</li>
+          <li>Standardized shipping and return policies.</li>
+        </ul>
+      </div>
+
+<h2>Fees & Commissions</h2>
+      <div class="card2">
+        <p>To maintain a high-quality service, a small commission is charged on every successful sale.</p>
+        <ul >
+          <li><strong>Platform Commission:</strong> 10% per order.</li>
+          <li><strong>Payment Gateway Fee:</strong> varies by provider.</li>
+          <li><strong>Shipping:</strong> depends on the courier and destination.</li>
+        </ul>
+      </div>
+      <h2>Frequently Asked Questions</h2>
+      <div class="card3" onclick="openn(this)">
+        <h4> ▸ Can I return a product?</h4>
+        <p>Yes, if the product is defective or not as described. Standard return period is … days from delivery.</p>
+      </div>
+      <div class="card3" onclick="openn(this)">
+        <h4> ▸ When will sellers get paid?</h4>
+        <p>Once the order is delivered and the return period has passed, funds are transferred to the seller’s bank account or wallet.</p>
+      </div>
+      <div class="card3" onclick="openn(this)">
+        <h4> ▸ What payment methods are available?</h4>
+        <p>Credit/Debit cards, digital wallets, and (optional) cash on delivery depending on location.</p>
+      </div>
+      <div class="card3" onclick="openn(this)">
+        <h4> ▸ Is customer support available?</h4>
+        <p>Absolutely! Our team is available via email, live chat, and the help center.</p>
+      </div>
+    </section>
+    <!-- ----------------------------- -->
+  <footer>
+        <div class="footsec">
+            <!-- <img  src="img/logohand-removebg-preview.png" alt="logo" id="footlogo"> -->
+            <img  src="assets/img/logof.png" alt="logo" id="footlogo">
+        </div>
+
+        <div class="footsec">
+
+            <p>About</p>
+            <ul>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="#">Delivery Information</a></li>
+                <li> <a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li> <a href="#">Contact Us</a></li>
+            </ul>
+        
+        </div>
+
+        <div class="footsec">
+            <p>My Account</p> 
+            <ul>
+                <li><a href="#">Sign In</a></li>
+                <li> <a href="#">View Cart</a></li>
+                <li><a href="#">Track My Order</a></li>
+                <li><a href="#">Help</a></li>
+            </ul>
+        </div>
+        <div class="footsec">
+        
+            
+             <p> Contact </p>
+             <ul class="footlist">
+             <li>Email:<a href="https://mail.google.com/mail/u/0/#inbox">Handora@gmail.com</a></li>
+             <li> Phone:+201111222223</li>
+             </ul>
+           
+             </div>
+        <div id="fin">
+            <p> &copy; 2025 Handora.All Rights Preserved</p>
+        </div>
+
+    </footer>
+
+    
+    
+   
+        
+    <script>
+         function openn(card) {
+          let desc = card.querySelector("p"); 
+          if(desc.style.display=='none')
+          desc.style.display = "block"; 
+          else
+          desc.style.display='none'
+        }
+    </script>
+
+</body>
+</html>
